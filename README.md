@@ -10,14 +10,17 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rohitsharma6359&color=10b981&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://fitpulse-api-c7dp.onrender.com/">
+    <img src="https://img.shields.io/badge/FitPulse_Live-fitpulse--api.onrender.com-10B981?style=for-the-badge&logo=render&logoColor=white" alt="FitPulse Live App" />
+  </a>
   <a href="https://github.com/Rohitsharma6359/fitpulse-showcase">
-    <img src="https://img.shields.io/badge/Interactive_Demos-fitpulse--showcase-10B981?style=for-the-badge&logo=github&logoColor=white" alt="FitPulse Showcase" />
+    <img src="https://img.shields.io/badge/Interactive_Demos-fitpulse--showcase-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="FitPulse Showcase" />
+  </a>
+  <a href="https://www.linkedin.com/in/rohitsharma6359/">
+    <img src="https://img.shields.io/badge/LinkedIn-rohitsharma6359-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sharmarohit635959@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sharmarohit635959%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Rohitsharma6359">
-    <img src="https://img.shields.io/github/followers/Rohitsharma6359?label=Follow&style=for-the-badge&color=0f172a" alt="Follow Rohit" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -26,9 +29,9 @@
 ### 👋 About Me
 
 - 📍 **Location:** Gandhinagar, Gujarat, India
-- 🚀 **Flagship Product:** Founder & Lead Engineer of **FitPulse** — a multi-tenant AI fitness, nutrition, sleep, and gym coaching platform (Web + Android App)
+- 🚀 **Flagship Product:** Founder & Lead Engineer of [**FitPulse**](https://fitpulse-api-c7dp.onrender.com/) — a multi-tenant AI fitness, nutrition, sleep, and gym coaching platform (Web + Android App)
 - 🧠 **Focus Areas:** Resilient Spring Boot backends, React + TypeScript dashboards, PostgreSQL performance tuning, and multi-provider AI orchestration
-- 🤝 **Open To:** Commercial gym tech partnerships, full-stack engineering collaboration, and AI product architecture
+- 🔗 **Connect:** [LinkedIn](https://www.linkedin.com/in/rohitsharma6359/) · [Live App](https://fitpulse-api-c7dp.onrender.com/) · [Email](mailto:sharmarohit635959@gmail.com)
 
 ---
 
