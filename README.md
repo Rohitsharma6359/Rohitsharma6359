@@ -10,6 +10,9 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rohitsharma6359&color=10b981&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <a href="https://github.com/Rohitsharma6359/fitpulse-showcase">
+    <img src="https://img.shields.io/badge/Interactive_Demos-fitpulse--showcase-10B981?style=for-the-badge&logo=github&logoColor=white" alt="FitPulse Showcase" />
+  </a>
   <a href="mailto:sharmarohit635959@gmail.com">
     <img src="https://img.shields.io/badge/Email-sharmarohit635959%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -29,12 +32,18 @@
 
 ---
 
-### ⚡ Featured Build: FitPulse AI Fitness & Coaching Platform
+### ⚡ Featured Projects & Interactive Showcases
 
-> Designed to serve **Independent Users**, **Personal Trainers**, and **Commercial Gyms** from a single high-efficiency architecture.
+> Production code for **FitPulse** lives in a private repo. Explore the public interactive UI demos & system architecture in [**`fitpulse-showcase`**](https://github.com/Rohitsharma6359/fitpulse-showcase) *(or via [Live Showcase Page](https://rohitsharma6359.github.io/fitpulse-showcase/))*.
+
+| Showcase | Description | Interactive Preview |
+| :--- | :--- | :--- |
+| **Trainer Hub Split View (20+ Clients)** | Master–detail coaching roster, body metrics strip, and client disambiguation UX across Desktop & Mobile | [Open Demo](https://rohitsharma6359.github.io/fitpulse-showcase/trainer-roster-demo.html) |
+| **Gym Partner Portal & QR Check-In** | Multi-tenant gym management, live gym-name branding, desk QR check-in simulator & churn alerts | [Open Demo](https://rohitsharma6359.github.io/fitpulse-showcase/gym-partner-demo.html) |
+| **1-Page Gym Partner Overview** | Printable A4 partner brief covering member, trainer, and gym features | [Open Brief](https://rohitsharma6359.github.io/fitpulse-showcase/partner-overview.html) |
 
 <details>
-<summary><strong>🤖 1. Centralised Multi-Provider AI Gateway (Click to expand)</strong></summary>
+<summary><strong>🤖 Core System 1: Multi-Provider AI Gateway (Click to expand)</strong></summary>
 
 - Orchestrates across **Groq, Google Gemini, Cloudflare Workers AI, and OpenRouter** with automatic failover (`429`, `5xx`, timeouts).
 - Built with **Resilience4j** circuit breakers/retries, **Bucket4j** per-user & global rate limiting, and token/cost budgets.
@@ -43,7 +52,7 @@
 </details>
 
 <details>
-<summary><strong>🏋️ 2. Coach & Multi-Client Split-View Portal (Click to expand)</strong></summary>
+<summary><strong>🏋️ Core System 2: Multi-Tenant Coach & Gym Portal (Click to expand)</strong></summary>
 
 - Shareable **Trainer Codes & Invite Links**, pending approval queue, and disambiguated client search (by name, email, ID, or goal).
 - Responsive **Master–Detail Split View** built for managing 20+ athletes cleanly on both Desktop and Mobile.
@@ -52,7 +61,7 @@
 </details>
 
 <details>
-<summary><strong>📱 3. Member Experience & Smart Tracking (Web + Android)</strong></summary>
+<summary><strong>📱 Core System 3: Cross-Platform Web & Android App (Click to expand)</strong></summary>
 
 - Activity rings for calories, macros, hydration, steps, workouts, and sleep recovery.
 - **Meal Photo AI Macro Analysis**, **Camera Barcode Scanner**, Workout Video Guides, and downloadable **Weekly Nutrition / Workout Split PDFs**.
