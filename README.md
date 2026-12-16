@@ -89,11 +89,19 @@
 
 ---
 
-### 📊 Live GitHub Stats
+### 📊 Live GitHub Stats & Contribution Snake
 
 <p align="center">
   <img height="168" src="https://github-readme-stats.vercel.app/api?username=Rohitsharma6359&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Rohit Sharma GitHub Stats" />
   <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitsharma6359&theme=tokyonight&hide_border=true" alt="Rohit Sharma Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohitsharma6359/Rohitsharma6359/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohitsharma6359/Rohitsharma6359/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Rohitsharma6359/Rohitsharma6359/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 <div align="center">
